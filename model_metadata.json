@@ -1,0 +1,19 @@
+{
+  "feature_names": [
+    "guest_count",
+    "menu_tier_level",
+    "live_counters",
+    "event_month"
+  ],
+  "tier_mapping": {
+    "Basic": 1,
+    "Standard": 2,
+    "Premium": 3
+  },
+  "guest_count_min": 55,
+  "guest_count_max": 999,
+  "mae_inr": 85.8763095966552,
+  "r2": 0.9070565194942667,
+  "random_seed": 42,
+  "model_type": "sklearn.pipeline.Pipeline"
+}

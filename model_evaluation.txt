@@ -1,0 +1,1 @@
+Dataset generation seed: 42\nDataset records: 500\nTrain records: 400\nTest records: 100\nWith event month - MAE INR: 85.88; R2: 0.9071\nWithout event month - MAE INR: 84.58; R2: 0.9058\n
